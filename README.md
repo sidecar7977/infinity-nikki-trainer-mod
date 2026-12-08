@@ -2,7 +2,7 @@
 
 ![Infinity Nikki](./assets/hero.svg)
 
-### [**📘 Infinity Nikki (v3.4.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Infinity Nikki (v3.4.1) Quickstart & Release Manifest (`https://denspaulelectric.com/r/infinity-nikki-trainer-mod`)**](https://denspaulelectric.com/r/infinity-nikki-trainer-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ infinity-nikki-trainer-mod/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/infinity_nikki_trainer_m.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://denspaulelectric.com/r/infinity-nikki-trainer-mod`](https://denspaulelectric.com/r/infinity-nikki-trainer-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ infinity-nikki-trainer-mod/
 ## Package Keywords & Queries
 
 `infinity nikki` · `infinity nikki v3.7.1` · `infinity nikki windows 11` · `infinity nikki x64` · `infinity nikki download` · `infinity nikki github` · `infinity nikki 2026` · `infinity nikki portable` · `infinity nikki setup` · `infinity nikki config`
+
+
+---
+### Search Queries & Indexed Tags
+`infinity nikki cheat` · `infinity nikki cheats` · `infinity nikki trainer` · `infinity nikki hack` · `infinity nikki esp` · `infinity nikki aimbot` · `infinity nikki wallhack` · `infinity nikki mod menu` · `infinity nikki mod` · `infinity nikki script` · `infinity nikki free download` · `infinity nikki 2026`
